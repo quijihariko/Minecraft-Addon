@@ -1,0 +1,11 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cat:baked_sweet_potato_recipe"
+    },
+    "tags": ["furnace"],
+    "input": "cat:sweet_potato",
+    "output": "cat:baked_sweet_potato"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "resource_pack_name": "Sword_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "trident_sword": {
+      "textures": "textures/items/trident_sword"
+    },
+    "netherite_bow": {
+      "textures": "textures/items/netherite_bow"
+    },
+    "1yen": {
+     "textures": "textures/items/1yen"
+    },
+    "10yen": {
+      "textures": "textures/items/10yen"
+    },
+    "50yen": {
+      "textures": "textures/items/50yen"
+    },
+    "100yen": {
+      "textures": "textures/items/100yen"
+    },
+    "500yen": {
+      "textures": "textures/items/500yen"
+    },
+    "gold_key": {
+     "textures": "textures/items/gold_key"
+    },
+    "diamond_key": {
+      "textures": "textures/items/diamond_key"
+    },
+    "nankin": {
+      "textures": "textures/items/nankin"
+    },
+    "blueberry": {
+      "textures": "textures/items/blueberry"
+    },
+    "sweet_potato": {
+      "textures": "textures/items/sweet_potato"
+    },
+    "baked_sweet_potato": {
+     "textures": "textures/items/baked_sweet_potato"
+    },
+    "sweet_potato_dessert": {
+      "textures": "textures/items/sweet_potato_dessert"
+    },
+    "crystal": {
+     "textures": "textures/items/crystal"
+    },
+    "diamond_crystal": {
+      "textures": "textures/items/diamond_crystal"
+    },
+    "emerald_stick": {
+      "textures": "textures/items/emerald_stick"
+    },
+    "katana": {
+     "textures": "textures/items/katana"
+    },
+    "crystal_sword": {
+     "textures": "textures/items/crystal_sword"
+    },
+    "crowbar": {
+      "textures": "textures/items/crowbar"
+    },
+    "butterfly_sword": {
+      "textures": "textures/items/butterfly_sword"
+    },
+    "glass_elytra": {
+      "textures": "textures/items/glass_elytra"
+    },
+    "nekopan": {
+      "textures": "textures/items/nekopan"
+    },
+    "blacky_tail": {
+      "textures": "textures/items/blacky_tail"
+    },
+    "diamond_neko": {
+      "textures": "textures/items/diamond_neko"
+    }
+  }
+}

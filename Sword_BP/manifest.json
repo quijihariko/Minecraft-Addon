@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Sword BP",
+    "description": "Original sword by son",
+    "uuid": "8d4c9f3e-6a2b-4f1a-9c83-7e5b1d4a2f90",
+    "version": [1,0,0],
+    "min_engine_version": [1,21,33]
+  },
+  "modules": [
+  {
+    "type": "script",
+    "language": "javascript",
+    "uuid": "43D76AAF-EC4D-4958-A4CB-CA5F84C43FDE",
+    "version": [1,0,0],
+    "entry": "scripts/main.js"
+  },
+  {
+    "type": "data",
+    "uuid": "c1e7a2b8-3f49-4d6e-8a21-5b9c0f7d6e33",
+    "version": [1,0,0]
+  }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.14.0"
+    }
+  ]
+}

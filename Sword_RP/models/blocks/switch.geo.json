@@ -1,0 +1,53 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.switch",
+        "texture_width": 24,
+        "texture_height": 24,
+        "visible_bounds_width": 1.5,
+        "visible_bounds_height": 1.0,
+        "visible_bounds_offset": [0, 0.25, 0]
+      },
+      "bones": [
+        {
+          "name": "switch",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-6, 0, -0.5],
+              "size": [12, 4, 1],
+              "uv": {
+                "north": {
+                  "uv": [0, 8],
+                  "uv_size": [24, 8]
+                },
+                "south": {
+                  "uv": [0, 8],
+                  "uv_size": [24, 8]
+                },
+                "east": {
+                  "uv": [0, 8],
+                  "uv_size": [1, 8]
+                },
+                "west": {
+                  "uv": [0, 8],
+                  "uv_size": [1, 8]
+                },
+                "up": {
+                  "uv": [0, 8],
+                  "uv_size": [24, 1]
+                },
+                "down": {
+                  "uv": [0, 15],
+                  "uv_size": [24, 1]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

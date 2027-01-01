@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cat:50yen",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "50yen",
+      "minecraft:display_name": {
+        "value": "50円"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cat:switch",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.switch",
+
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "switch",
+          "render_method": "alpha_test"
+        }
+      },
+
+      "minecraft:collision_box": {
+        "origin": [-6, 0, -0.5],
+        "size": [12, 4, 1]
+      },
+
+      "minecraft:selection_box": {
+        "origin": [-6, 0, -0.5],
+        "size": [12, 4, 1]
+      },
+
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.2
+      }
+    }
+  }
+}

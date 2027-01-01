@@ -1,0 +1,48 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cat:katana_recipe"
+    },
+
+    "tags": [
+      "crafting_table"
+    ],
+
+    "pattern": [
+      "GTX",
+      "DNT",
+      "SDG"
+    ],
+
+    "key": {
+      "G": {
+        "item": "minecraft:gold_ingot"
+      },
+      "T": {
+        "item": "minecraft:trident"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      },
+      "N": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "S": {
+        "item": "minecraft:netherite_sword"
+      },
+      "X": {
+       "item": "minecraft:tnt"
+      }
+    },
+
+    "result": {
+      "item": "cat:katana",
+      "count": 1
+    },
+
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

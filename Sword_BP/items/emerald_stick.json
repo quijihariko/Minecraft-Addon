@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cat:emerald_stick",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "emerald_stick",
+      "minecraft:display_name": {
+        "value": "エメラルドの棒"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cat:trident_sword_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "NTI",
+      "DTT",
+      "SDN"
+    ],
+    "key": {
+      "N": {
+        "item": "minecraft:nether_star"
+      },
+      "T": {
+        "item": "minecraft:trident"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      },
+      "I": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "result": {
+      "item": "cat:trident_sword",
+      "count": 1
+    }
+  }
+}

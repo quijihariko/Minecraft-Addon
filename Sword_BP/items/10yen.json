@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cat:10yen",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "10yen",
+      "minecraft:display_name": {
+        "value": "10円"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

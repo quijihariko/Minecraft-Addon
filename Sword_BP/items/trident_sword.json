@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cat:trident_sword"
+    },
+    "components": {
+      "minecraft:icon": "trident_sword",
+      "minecraft:display_name": {
+        "value": "トライデントソード"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:damage": 20
+    }
+  }
+}

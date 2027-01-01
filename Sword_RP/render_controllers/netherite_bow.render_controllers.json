@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10",
+  "render_controllers": {
+    "controller.render.netherite_bow": {
+      "arrays": {
+        "textures": {
+          "array.netherite_bow_texture_frames": [
+            "texture.default",
+            "texture.netherite_bow_pulling_0",
+            "texture.netherite_bow_pulling_1",
+            "texture.netherite_bow_pulling_2"
+          ]
+        },
+        "geometries": {
+          "array.netherite_bow_geo_frames": [
+            "geometry.default",
+            "geometry.netherite_bow_pulling_0",
+            "geometry.netherite_bow_pulling_1",
+            "geometry.netherite_bow_pulling_2"
+          ]
+        }
+      },
+      "geometry": "array.netherite_bow_geo_frames[variable.bow_tex_idx]",
+      "materials": [
+        {
+          "*": "variable.is_enchanted ? material.enchanted : material.default"
+        }
+      ],
+      "textures": [
+        "array.netherite_bow_texture_frames[variable.bow_tex_idx]",
+        "texture.enchanted"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "Sword_RP",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "switch": {
+      "textures": "textures/blocks/switch"
+    },
+    "diamond_neko": {
+      "textures":  "textures/blocks/diamond_neko_model"
+    }
+  }
+}
